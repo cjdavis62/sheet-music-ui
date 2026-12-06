@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Your own scores and annotations stay local unless you choose to add them
+scores/*
+!scores/.gitkeep
+annotations/*
+!annotations/.gitkeep
+inbox/*
+!inbox/.gitkeep

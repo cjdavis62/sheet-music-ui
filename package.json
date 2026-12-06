@@ -1,0 +1,10 @@
+{
+  "name": "score-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local practice app for single-line instrumental parts",
+  "scripts": {
+    "test": "node --test"
+  }
+}
